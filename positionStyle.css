@@ -1,0 +1,29 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+#box1 {
+    position: static;
+    background-color: red;
+}
+
+#box2 {
+    position: relative;
+    top: 10px;
+    background-color: #00ffbd;
+}
+#box3 {
+    background-color: blueviolet;
+    position: sticky;
+    top: 0;
+    left: 120px;
+    
+}
+#box4 {
+    
+    position: fixed;
+    top: 0;
+}
