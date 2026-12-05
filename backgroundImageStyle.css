@@ -1,0 +1,23 @@
+h1{
+    text-decoration: underline;
+}
+div{
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    margin-right: 25px;
+}
+#box1 {
+    /* background-color: #00ffbd; */
+    background-image: url(cat_photo.jpg);
+    background-size: contain;
+}
+#box2 {
+    background-color: #ffbcbd;
+}
+#box3 {
+    background-color: #123ffc;
+}
+#box4 {
+    background-color: #00bdfa;
+}
