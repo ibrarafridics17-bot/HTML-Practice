@@ -1,4 +1,4 @@
-body{
+/* body{
     text-align: center;
 }
 div{
@@ -12,7 +12,7 @@ div{
     height: 200px;
     display: flex;
     flex-direction: row;
-    /* justify-content: space-evenly/ space-around/ space-between/ flex-start / flex-end / centre ; */
+    justify-content: space-evenly/ space-around/ space-between/ flex-start / flex-end / centre ;
     justify-content: space-evenly;
 }
 #box1 {
@@ -30,4 +30,18 @@ div{
 }
 #box5 {
     background-color: indianred;
+} */
+
+.outer{
+    height: 500px;
+    width: 500px;
+    background-color:cornflowerblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner {
+    height: 100px;
+    width: 100px;
+    background-color: darkgoldenrod;
 }
